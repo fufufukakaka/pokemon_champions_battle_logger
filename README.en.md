@@ -27,7 +27,7 @@
 - **COMMA Evaluation (Beta)** - For singles and doubles, see COMMA's value right after team selection and at each of your decisions, the move it would pick, and the team it would bring. COMMA is an AI trained through self-play. The value estimates how things go if COMMA plays on from that point; it is not your chance of winning that battle
 - **Rematch and Playground** - Rematch an opponent from your records, or practice against COMMA with any party. Singles and doubles (doubles rematches at Normal only)
 - **Language Support** - The app UI supports Japanese and English. Game text recognition supports Japanese, English, Traditional Chinese, Simplified Chinese, Korean, French, Spanish, Italian, and German
-- **Local Records** - Battle records stay on your machine. Some OCR / AI features may use external AI APIs when configured. COMMA Evaluation, rematches, and the Playground need an internet connection and send battle or party data to COMMA's server (trainer names and nicknames are not sent)
+- **Local Records** - Battle records stay on your machine. Some OCR / AI features may use external AI APIs when configured. COMMA Evaluation, rematches, and the Playground need an internet connection and send battle or party data to COMMA's server (trainer names and nicknames are not sent; the server does not store what it receives and discards it as soon as the request is done)
 - **Free for Personal Use**
 
 ## Download
